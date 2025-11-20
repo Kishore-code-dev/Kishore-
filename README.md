@@ -37,8 +37,8 @@
 
 ## 📫 How to Reach Me
 
-- [LinkedIn](https://www.linkedin.com/in/your-link) <!-- Add your actual LinkedIn profile link -->
-- Email: your.email@example.com <!-- Replace with your real email address -->
+- [LinkedIn](https://www.linkedin.com/in/mr-kishore-kumar) <!-- Add your actual LinkedIn profile link -->
+- Email: kishorethuhilan@gmail.com <!-- Replace with your real email address -->
 
 ---
 
